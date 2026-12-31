@@ -1,0 +1,43 @@
+# Compiled binaries and default outputs
+a.out
+*.out
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files, assembly, and preprocessed output
+*.o
+*.obj
+*.i
+*.s
+
+# Static libraries and archives
+*.a
+*.lib
+
+# Debug symbols and crash dumps
+*.dSYM/
+*.pdb
+*.ilk
+*.exp
+core
+core.*
+
+# Dependency / coverage artifacts
+*.d
+*.gcno
+*.gcda
+*.gcov
+
+# Common out-of-source build directories
+build/
+out/
+cmake-build-*/
+
+# Editor / OS noise (optional if not in a global gitignore)
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
